@@ -1,0 +1,53 @@
+/* ====== Gaya Tambahan untuk Aplikasi Peta dan Cuaca ====== */
+
+/* Placeholder putih transparan */
+.custom-placeholder::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Efek transisi smooth */
+#weatherInfo, #errorMessage {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Peta agar penuh layar */
+#map {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* Loader animasi */
+.fa-spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Efek glass (transparan buram) */
+.backdrop-blur-md {
+  backdrop-filter: blur(10px);
+}
+
+/* Border lembut di panel */
+#weatherInfo {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Hover pada input */
+input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5);
+}
+
+/* Tampilan tombol */
+button {
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #2563eb;
+}
